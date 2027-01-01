@@ -72,3 +72,22 @@
     radial-gradient(at 100% 0%, rgba(168, 85, 247, 0.12) 0px, transparent 50%),
     radial-gradient(at 50% 100%, rgba(16, 185, 129, 0.08) 0px, transparent 50%);
 }
+
+/* Viewport-aware popover positioning for Study Focus Timer */
+.study-timer-popover::backdrop {
+  background: rgba(2, 6, 23, 0.35);
+}
+
+@supports (position-area: block-end) {
+  .study-timer-popover {
+    inset: auto;
+    margin: 0.5rem 0 0 0;
+    position-area: block-end span-inline-start;
+    position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline;
+  }
+
+  .study-timer-popover::backdrop {
+    background: transparent;
+  }
+}
+
