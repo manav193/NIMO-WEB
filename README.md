@@ -42,14 +42,19 @@
 
 ## 🚀 Getting Started
 
+### Prerequisites
+- Node.js 18.17+ (Node 20/22 recommended) and npm
+
 ### 1. Installation
-Dependencies are already installed in this workspace. To reinstall if needed:
 ```bash
+git clone https://github.com/manav193/NIMO-WEB.git
+cd NIMO-WEB
 npm install
+cp .env.example .env.local   # then add your OpenRouter key
 ```
 
 ### 2. Configure OpenRouter API Key (Optional)
-Create or edit `.env.local`:
+Edit `.env.local` (git-ignored, never commit it):
 ```env
 OPENROUTER_API_KEY=sk-or-v1-your-key-here
 NEXT_PUBLIC_OPENROUTER_MODEL=google/gemini-2.0-flash-exp:free
@@ -67,6 +72,21 @@ Open your browser at [http://localhost:3000](http://localhost:3000).
 npm run build
 npm run start
 ```
+
+### 5. Checks
+```bash
+npm run typecheck   # tsc --noEmit
+npm run build       # production build (also type-checks)
+```
+There is no automated test suite yet.
+
+---
+
+## 🛠 Tech Stack
+Next.js 14 (App Router), React 18, TypeScript, Tailwind CSS, KaTeX, Three.js, canvas-confetti, lucide-react, OpenRouter API (Gemini 2.0 Flash).
+
+## 🌐 Live Demo
+No live deployment link is configured yet.
 
 ---
 
