@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import { sounds } from "@/lib/sound-effects";
 import { ApiKeyModal } from "./ApiKeyModal";
+import { StudyTimer } from "./StudyTimer";
 
 export function Header() {
   const [isApiKeyModalOpen, setIsApiKeyModalOpen] = useState(false);
@@ -52,6 +53,9 @@ export function Header() {
 
         {/* Right: Quick Actions */}
         <div className="flex items-center gap-2.5">
+          {/* Study Focus Timer (Pomodoro) */}
+          <StudyTimer soundEnabled={soundEnabled} />
+
           {/* Quick Voice Mode Button */}
           <Link
             href="/voice"
